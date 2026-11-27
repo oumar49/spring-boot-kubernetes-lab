@@ -1,7 +1,9 @@
 site_name: Knote — Spring Boot & Kubernetes Lab
 site_description: Parcours Cloud Native pratique et progressif
-site_url: https://REPLACE_OWNER.github.io/REPLACE_REPO/
-repo_url: https://github.com/REPLACE_OWNER/REPLACE_REPO
+site_url: https://oumar49.github.io/spring-boot-kubernetes-lab/
+repo_url: https://github.com/oumar49/spring-boot-kubernetes-lab
+
+
 theme:
   name: material
   language: fr
