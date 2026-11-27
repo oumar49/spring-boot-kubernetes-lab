@@ -1,0 +1,20 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '25', cache: maven }
+      - run: chmod +x mvnw || true
+      - run: mvn -B -f pom.xml clean verify
+      - name: Validate Kubernetes manifests
+        uses: azure/setup-kubectl@v4
+        with: { version: 'v1.37.2' }
+      - run: kubectl kustomize k8s/overlays/kind

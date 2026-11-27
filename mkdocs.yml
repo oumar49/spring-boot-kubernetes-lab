@@ -1,0 +1,32 @@
+site_name: Knote — Spring Boot & Kubernetes Lab
+site_description: Parcours Cloud Native pratique et progressif
+site_url: https://REPLACE_OWNER.github.io/REPLACE_REPO/
+repo_url: https://github.com/REPLACE_OWNER/REPLACE_REPO
+theme:
+  name: material
+  language: fr
+  features: [navigation.instant, navigation.sections, navigation.top, content.code.copy, content.tabs.link]
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+nav:
+  - Accueil: index.md
+  - 00 — Prérequis: 00-prerequisites.md
+  - 01 — Architecture: 01-architecture.md
+  - 02 — Application: 02-application.md
+  - 03 — Tests & local: 03-local.md
+  - 04 — Conteneurisation: 04-container.md
+  - 05 — CI/CD: 05-cicd.md
+  - 06 — Kubernetes avec Kind: 06-kubernetes.md
+  - 07 — Stockage objet: 07-object-storage.md
+  - 08 — Réseau: 08-networking.md
+  - 09 — Observabilité: 09-observability.md
+  - 10 — Résilience: 10-resilience.md
+  - 11 — Sécurité & GitOps: 11-security-gitops.md
+  - 12 — Maintenance: 12-maintenance.md
+  - Challenges: challenges.md

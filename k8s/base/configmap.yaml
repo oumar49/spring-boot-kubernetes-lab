@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: knote-config
+data:
+  SPRING_PROFILES_ACTIVE: kubernetes
+  MONGO_URI: mongodb://mongo:27017/knote
+  STORAGE_PROVIDER: minio
+  S3_ENDPOINT: http://minio:9000
+  S3_BUCKET: knote-images
