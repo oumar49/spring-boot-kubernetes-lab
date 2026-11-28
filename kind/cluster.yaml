@@ -6,5 +6,5 @@ nodes:
     image: kindest/node:v1.37.0
     extraPortMappings:
       - containerPort: 30080
-        hostPort: 8080
+        hostPort: 8082
         protocol: TCP
